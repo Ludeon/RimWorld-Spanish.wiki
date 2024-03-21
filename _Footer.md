@@ -1,1 +1,0 @@
-Recuerda visitar el Discord de Facción Hispana desde el menú principal del repositorio si tienes alguna duda.
